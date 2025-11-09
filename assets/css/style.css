@@ -1,0 +1,326 @@
+/* Importa a nova fonte 'Lato' */
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap');
+
+body {
+    font-family: 'Lato', sans-serif;
+    background-color: #f8f9fa; 
+    display: flex;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px; 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06); 
+    width: 400px;
+    margin: auto;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    font-weight: 700; 
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-top: 10px;
+    margin-bottom: 5px;
+    color: #444; 
+    font-weight: 700; 
+}
+
+input,
+textarea,
+select { 
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px; 
+    outline: none;
+    font-family: 'Lato', sans-serif; 
+    background-color: #fff; 
+    font-size: 1rem;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: #2077c9; 
+    box-shadow: 0 0 5px rgba(32, 201, 151, 0.4);
+}
+
+button {
+    margin-top: 20px;
+    background-color: #2077c9; 
+    color: #fff;
+    padding: 12px;
+    border: none;
+    border-radius: 4px; 
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: 700; 
+    font-size: 1rem;
+}
+
+button:hover {
+    background-color: #1a89ab; 
+}
+
+p {
+    text-align: center;
+    margin-top: 15px;
+}
+
+a {
+    color: #2077c9; 
+    text-decoration: none;
+    font-weight: 700;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* --- ESTILO NOVO: Link com aparência de botão --- */
+a.btn-link {
+    display: inline-block;
+    margin-top: 20px;
+    background-color: #2077c9; 
+    color: #fff;
+    padding: 12px;
+    border: none;
+    border-radius: 4px; 
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: 700; 
+    font-size: 1rem;
+    text-decoration: none; /* Remove sublinhado do link */
+}
+
+a.btn-link:hover {
+    background-color: #1a89ab; 
+    color: #fff;
+    text-decoration: none;
+}
+
+/* --- Estilos do Feed (feed.php) --- */
+
+aside {
+    width: 80px;
+    background-color: #ffffff; 
+    border-right: 1px solid #e0e6ec; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1.5rem 0;
+    justify-content: space-between; 
+    box-shadow: 1px 0 4px rgba(0, 0, 0, 0.05);
+    position: sticky;       
+    top: 0;                 
+    height: 100vh;          
+    box-sizing: border-box; 
+}
+
+.nav-icons {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    gap: 2rem; 
+}
+
+aside img {
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+aside img:hover {
+    transform: scale(1.15); 
+}
+
+.logout-btn { 
+    background: none; 
+    border: none; 
+    cursor: pointer; 
+    color: #d9534f; 
+    font-weight: 700; 
+    font-family: 'Lato', sans-serif; 
+    font-size: 0.9rem;
+    padding: 10px; 
+    margin: 0; 
+}
+.logout-btn:hover { 
+    text-decoration: underline; 
+    background-color: #f7f7f7;
+    border-radius: 4px;
+}
+
+
+main {
+    flex: 1;
+    max-width: 800px;
+    margin: 2rem auto;
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 8px; 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06); 
+}
+
+.perfil {
+    display: flex;
+    align-items: center;
+    gap: 1rem; 
+}
+
+.perfil > img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%; 
+}
+
+.perfil .nome {
+    font-size: 1.2rem;
+    font-weight: 700; 
+}
+
+.perfil .usuario {
+    font-size: 0.9rem;
+    color: #777;
+}
+
+
+.campo-postagem {
+    margin-top: 1.5rem;
+}
+
+.campo-postagem textarea {
+    width: 100%;
+    height: 80px;
+    padding: 1rem;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px; 
+    resize: none;
+    outline: none;
+    transition: 0.3s;
+    box-sizing: border-box; 
+}
+
+.campo-postagem button {
+    margin-top: 0.5rem;
+    background-color: #2077c9; 
+    color: #fff;
+    padding: 0.6rem 1.2rem;
+    border: none;
+    border-radius: 4px; 
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.campo-postagem button:hover {
+    background-color: #1a89ab; 
+}
+
+.postagens {
+    margin-top: 2rem;
+}
+
+.postagem {
+    border-top: 1px solid #eee;
+    padding: 1rem 0;
+}
+.postagem:first-child { 
+    border-top: none;
+    padding-top: 0;
+}
+
+.postagem .cabecalho {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.postagem .cabecalho img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.postagem .conteudo {
+    margin-top: 0.5rem;
+    font-size: 1rem;
+    line-height: 1.5; 
+}
+
+.interacoes {
+    margin-top: 0.5rem;
+    font-size: 0.85rem;
+    color: #555;
+}
+
+.interacoes button {
+    border: none;
+    background: none;
+    color: #2077c9; 
+    cursor: pointer;
+    padding: 0;
+    font-size: 14px;
+    font-weight: 700;
+    margin: 0; 
+}
+
+.interacoes button:hover {
+    color: #1a89ab;
+    text-decoration: underline;
+}
+
+.postagem-vazia {
+    text-align: center;
+    color: #777;
+    padding: 2rem;
+}
+
+/* --- ESTILOS NOVOS: Card de Detalhes do Perfil --- */
+.profile-details-card {
+    background: #fafafa;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    padding: 1rem 1.5rem;
+    margin-top: 2.5rem;
+    border-top: 1px solid #eee;
+    padding-top: 1.5rem;
+}
+
+.profile-details-card h2 {
+    margin-top: 0.5rem;
+    border-bottom: 2px solid #2077c9;
+    padding-bottom: 0.5rem;
+    display: inline-block;
+}
+
+.detail-item {
+    display: flex;
+    flex-wrap: wrap; /* Permite quebra de linha em telas pequenas */
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0.5rem;
+    border-bottom: 1px solid #f0f0f0;
+    font-size: 1.1rem;
+}
+.detail-item:last-child {
+    border-bottom: none;
+}
+.detail-label {
+    font-weight: 700;
+    color: #555;
+}
+.detail-value {
+    color: #333;
+}

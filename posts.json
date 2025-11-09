@@ -1,0 +1,23 @@
+[
+    {
+        "autor": "Matheus Leonardo",
+        "username": "manotheuzz",
+        "conteudo": "teste",
+        "likes": []
+    },
+    {
+        "autor": "Matheus Leonardo",
+        "username": "manotheuzz",
+        "conteudo": "teste",
+        "likes": []
+    },
+    {
+        "autor": "Matheus Leonardo",
+        "username": "manotheuzz",
+        "conteudo": "ASDASDA",
+        "likes": [
+            "manotheuzz2",
+            "manotheuzz"
+        ]
+    }
+]

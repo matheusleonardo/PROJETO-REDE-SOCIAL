@@ -1,0 +1,26 @@
+[
+    {
+        "name": "Matheus Leonardo",
+        "username": "manotheuzz",
+        "email": "matheusleonardo951@gmail.com",
+        "password": "R123456",
+        "birth": "2004-03-29",
+        "gender": "masculino"
+    },
+    {
+        "name": "Matheus Leonardo",
+        "username": "manotheuzz2",
+        "email": "matheusleonardo9512@gmail.com",
+        "password": "R123456",
+        "birth": "2004-03-29",
+        "gender": "masculino"
+    },
+    {
+        "name": "MATHEUS LEONARDO",
+        "username": "thetheu",
+        "email": "matheus@gmail.com",
+        "password": "R123456",
+        "birth": "2004-03-29",
+        "gender": "masculino"
+    }
+]
